@@ -1,6 +1,14 @@
 {
     "news": [
         {
+            "id": 11,
+            "date": "2026-12-07",
+            "content": "Akshita Dabral joined the team as a Junior Research Fellow (JRF).",
+            "type": "hire",
+            "highlightedNames": ["Akshita Dabral"]
+            
+        },
+        {
             "id": 10,
             "date": "2026-11-19",
             "content": "Dr. Vignesh Muralidharan and team published research in Frontiers in Human Neuroscience covered by local media",
@@ -24,7 +32,7 @@
             "date": "2026-07-24",
             "content": "Mohammed Aflah joined the team as a PhD scholar.",
             "type": "hire",
-            "highlightedNames": [""]
+            "highlightedNames": ["Mohammed Aflah"]
             
         },
         {

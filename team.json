@@ -119,7 +119,23 @@
                 "github": "https://github.com/perwez009",
                 "scholar": "https://scholar.google.com/citations?user=lVamkUAAAAAJ&hl=en&oi=ao"
                 }
-            }        
+        },
+        {
+            "id": 8,
+            "name": "Akshita Dabral",
+            "position": "Junior Research Fellow (JRF)",
+            "category": "staff",
+            "bio": "Akshita completed her MSc in Neuropsychology at NFSU Gandhinagar. She is currently working on the brain-heart axis and how central and autonomic interactions contribute to monitoring and regulating actions.",
+            "photo": "images/Current Members/akshita_dabral.jpeg",
+            "email": "akshitadabral[at]iitj[dot]ac[dot]in",
+            "interests": ["Conflict Perception","Error Monitoring"],
+            "joinDate": "Dec 2026",
+            "links": {
+                "linkedin": "http://www.linkedin.com/in/akshitadabral",
+                "scholar": "",
+                "github": ""
+            }
+        }        
 
         
     ],
