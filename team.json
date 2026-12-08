@@ -6,9 +6,9 @@
             "position": "Principal Investigator",
             "category": "faculty",
             "bio": "Vignesh did his PhD from IIT Madras and postdoctoral training from University of California San Diego. His current research interests are in the area of inhibitory control of actions and thoughts, perception engineering, and brain computer interfaces to develop novel strategies for cognitive control. Besides that he enjoys watching sports, supports Liverpool Football Club, karaoke and chess.",
-            "photo": "images/vignesh_muralidharan.jpg",
+            "photo": "images/Current Members/vignesh_muralidharan.jpg",
             "email": "vigneshmdharan[at]iitj[dot]ac[dot]in",
-            "interests": ["Behaviour", "Cognitive Control", "Computational Neuroscience", "Brain-Computer Interfaces"],
+            "interests": ["Behaviour","Cognitive Control","Computational Neuroscience","Brain-Computer Interfaces"],
             "joinDate": "2023",
             "links": {
                 "linkedin": "",
@@ -25,9 +25,9 @@
             "position": "PhD Candidate",
             "category": "phd",
             "bio": "Arpit has completed his bachelor's and master's degrees in Biomedical Engineering. He is working on understanding the neuroscience of action control and attention modulation, aiming to develop computational models investigating action control. In his free time, he enjoys learning about spirituality-meditation, and spending time in nature with friends and family. (Joint Supervision with Dr. Dipanjan Roy)",
-            "photo": "images/arpit.jpg",
+            "photo": "images/Current Members/arpit.jpg",
             "email": "p23ai0004[at]iitj[dot]ac[dot]in",
-            "interests": ["Neuroscience of Action Control", "Computational Neuroscience"],
+            "interests": ["Neuroscience of Action Control","Computational Neuroscience"],
             "joinDate": "2023",
             "links": {
                 "linkedin": "https://www.linkedin.com/in/arpit-shrimankar-0376a4127/",
@@ -41,9 +41,9 @@
             "position": "PhD Candidate",
             "category": "phd",
             "bio": "Prashansa has done her Bachelor's and Master's in Forensics. Her current research tries to understand the neuroscience of internal cognitive states like Mind Wandering and Intrusive thoughts. Her interests lie in understanding the mechanisms of inhibitory control over thoughts and translating this knowledge into real-world applications. Beyond academics, she enjoys reading fiction and engaging in conversations on consciousness, meditation, and personal growth",
-            "photo": "images/prashansa.jpeg",
+            "photo": "images/Current Members/prashansa.jpeg",
             "email": "p25ai0006[at]iitj[dot]ac[dot]in",
-            "interests": ["Mind-wandering", "Inhibitory control of thoughts"],
+            "interests": ["Mind-wandering","Inhibitory control of thoughts"],
             "joinDate": "2025",
             "links": {
                 "linkedin": "https://www.linkedin.com/in/prashansatripathi",
@@ -56,9 +56,12 @@
             "position": "PhD Candidate",
             "category": "phd",
             "bio": "Vivek has an Integrated Master's degree in Statistics and his current research lies in cognitive systems and psychological conditions with a focus on understanding intrusive thoughts which are unwanted, recurrent, involuntary thoughts often linked with dysregulated neural processes in psychological disorders. He aims to bridge his fascination for neuroscience with Statistics and AI to advance the understanding of complex cognitive processes. Beside these intrusive thoughts, he thinks of his next badminton match, a refreshing run, or the thrill of a traditional sports or esports match. (Joint Supervision with Dr. Romi Banerjee, CSE)",
-            "photo": "images/vivek.jpg",
+            "photo": "images/Current Members/vivek.jpg",
             "email": "d24csa007[at]iitj[dot]ac[dot]in",
-            "interests": ["Intrusive thoughts", "AI"],
+            "interests": [
+                "Intrusive thoughts",
+                "AI"
+            ],
             "joinDate": "2024",
             "links": {
                 "linkedin": "",
@@ -72,7 +75,7 @@
             "position": "PhD Candidate",
             "category": "phd",
             "bio": "Mohammed Aflah is from Thalassery, kerala. He has completed Bsc. Psychology from University of Madras. After that, he did master's in Cognitive Sciences from CBCS Allahabad. His broad interests include memory, self-representation and vision.",
-            "photo": "images/aflah.jpeg",
+            "photo": "images/Current Members/aflah.jpeg",
             "email": "p26ai0009[at]iitj[dot]ac[dot]in",
             "interests": [],
             "joinDate": "2026",
@@ -84,171 +87,229 @@
         },
         {
             "id": 6,
-            "name": "Md Shaheen Perwez",
-            "position": "Master's Student (M.S.R.)",
+            "name": "Prachi Sharma",
+            "position": "M.Tech",
             "category": "masters",
-            "bio": "Shaheen has done his B.Tech in Electrical Engineering. His research interest lies in Brain Computer Interfaces. He is currently working on role of beta bursts in graded force modulation as part of his MS project. Apart from neuroscience and BCI he loves watching football. (Joint Supervision with Dr. Bhivraj Suthar)",
-            "photo": "images/shaheen.jpg",
-            "email": "r23ab0004[at]iitj[dot]ac[dot]in",
-            "interests": ["Brain Computer Interface", "Robotics", "Machine Learning"],
-            "joinDate": "2023",
+            "bio": "With a background in Biotechnology, Prachi is intrigued by the complexities of the human brain and its immense potential. She is currently working on brain-heart interactions and neural dynamics. She is particularly interested in the mechanisms underlying self-regulation and how understanding these processes can help individuals improve their well-being. Beyond academics, she enjoys watching documentaries exploring different cultures, traditions, and belief systems.",
+            "photo": "images/Current Members/prachi.jpeg",
+            "email": "m26bbe006[at]iitj[dot]ac[dot]in",
+            "interests": [
+                "Brain Heart Interactions",
+                "EEG",
+                "Neural Dynamics"
+            ],
+            "joinDate": "2026",
             "links": {
-                "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
+                "linkedin": "https://www.linkedin.com/in/prachi-sharma-098531271/",
                 "github": ""
             }
         },
         {
             "id": 7,
-            "name": "Mihir Tomar",
-            "position": "Master's Student (M.Tech AR/VR)",
-            "category": "alumni",
-            "bio": "Mihir has completed his bachelors in Computer Science and Engineering. His current research focuses on integrating BCIs with Virtual Reality focusing on modulating sensorimotor dynamics using assisted action completion mechanism. He has a hobby of writing and watching stand-up poetry and also watching Anime/Movies/Sitcoms. When away from the screen, one may find him playing Badminton or Volleyball.",
-            "photo": "images/mihir.jpeg",
-            "email": "m24air006[at]iitj[dot]ac[dot]in",
-            "interests": ["BCI-VR integration", "Action Completion"],
-            "joinDate": "2024",
-            "links": {
-                "linkedin": "https://www.linkedin.com/in/mihir-tomar/",
-                "github": ""
-            }
-        },
-        {
-            "id": 8,
-            "name": "Shreya Deb",
-            "position": "Master's Student (M.S.R.)",
-            "category": "masters",
-            "bio": "Shreya has a B.Tech degree in Electrical and Electronics Engineering. Her current research, focused on Multisensory integration and Speech perception can be traced to her fascination for AI and understanding how multiple brain areas harmonize with each other to make sense of the world we live in and perceive. Apart from this, she also holds a keen interest in SNN, BCI & affect of climate change in neurobiology of humans. Additionally, Shreya also spends her time as a member of WWN-IBRO and NCWG. When not occupied by neuroscience, her brain seeks the company of stars, music and Kdramas. If she's not lost in the pages of a good book, you may find her writing poems as her way to wind down. (Joint Supervision with Dr. Dipanjan Roy)",
-            "photo": "images/shreya.jpg",
-            "email": "r23ab0002[at]iitj[dot]ac[dot]in",
-            "interests": ["Multisensory Perception", "tACS", "Female neuroendocrinology", "Environmental Neuroscience", "BCI "],
-            "joinDate": "2023",
-            "links": {
-                "linkedin": "https://www.linkedin.com/in/shreyadeb19",
-                "scholar": ""
-            }
-        },
-        {
-            "id": 9,
-            "name": "Pranaya Jayprakash",
-            "position": "B.Tech Student",
-            "category": "alumni",
-            "bio": "Pranaya is a B.Tech student at IIT Jodhpur.",
-            "photo": "images/pranaya.jpg",
-            "email": "b22ee086@iitj.ac.in",
-            "interests": ["Cognitove Control", "Sensorimotor Neural Oscillations"],
-            "joinDate": "2025",
-            "links": {
-                "linkedin": ""
-            }
-        },
-        {
-            "id": 10,
-            "name": "Ashish V",
-            "position": "Junior Research Fellow (JRF)",
+            "name": "Md Shaheen Perwez",
+            "position": "Project Associate ",
             "category": "staff",
-            "bio": "Ashish completed his M.Tech in Biological Engineering from IIT Gandhinagar. He is currently exploring the role of central and autonomic interaction during executive control of actions.",
-            "photo": "images/ashish.jpg",
-            "email": "ashish[at]iitj[dot]ac[dot]in",
-            "interests": ["Cognitive Control", "Consciousness","Motor Control"],
-            "joinDate": "2025",
+            "bio": "Shaheen has done his B.Tech in Electrical Engineering. His research interest lies in Brain Computer Interfaces. He has worked on the role of beta bursts in graded force modulation as part of his MS project. Apart from neuroscience and BCI he loves watching football.",
+            "photo": "images/Current Members/shaheen.jpg",
+            "email": "r23ab0004[at]iitj[dot]ac[dot]in",
+            "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning"],
+            "joinDate": " Jul 2026",
             "links": {
-                "linkedin": "https://www.linkedin.com/in/ashish-v-56815a315/",
-                "scholar": "",
-                "github": ""
-            }
-        },
-        {
-            "id": 11,
-            "name": "Vikas Kumar Sharma",
-            "position": "Master's Student (M.Tech AR/VR)",
-            "category": "alumni",
-            "bio": "",
-            "photo": "images/pranaya.jpg",
-            "email": "",
-            "interests": [],
-            "joinDate": "2024",
-            "links": {
-                "linkedin": "",
-                "scholar": "",
-                "github": ""
-            }
-        }
+                "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
+                "github": "https://github.com/perwez009",
+                "scholar": "https://scholar.google.com/citations?user=lVamkUAAAAAJ&hl=en&oi=ao"
+                }
+            }        
+
+        
     ],
 
     
+    "alumni": {
+        "phd": [],
+        "master": [
+            
+            {
+                "id": 4,
+                "name": "Shreya Deb",
+                "position": "MS (by Research)",
+                "period": "Aug 2023 - May 2026",
+                "category": "masters",
+                "bio": "Shreya has a B.Tech degree in Electrical and Electronics Engineering. Her current research, focused on Multisensory integration and Speech perception can be traced to her fascination for AI and understanding how multiple brain areas harmonize with each other to make sense of the world we live in and perceive. Apart from this, she also holds a keen interest in SNN, BCI & affect of climate change in neurobiology of humans. Additionally, Shreya also spends her time as a member of WWN-IBRO and NCWG. When not occupied by neuroscience, her brain seeks the company of stars, music and Kdramas. If she's not lost in the pages of a good book, you may find her writing poems as her way to wind down. (Joint Supervision with Dr. Dipanjan Roy)",
+                "photo": "images/Alumni/shreya.jpg",
+                "email": "r23ab0002[at]iitj[dot]ac[dot]in",
+                "interests": ["Multisensory Perception","tACS","Female neuroendocrinology","Environmental Neuroscience","BCI "],
+                "joinDate": "2023",
+                "links": {
+                    "linkedin": "https://www.linkedin.com/in/shreyadeb19",
+                    "scholar": ""
+                }
+            },
+            {
+                "id": 3,
+                "name": "Md Shaheen Perwez",
+                "position": "MS (by Research)",
+                "period": "Jan 2024 - May 2026",
+                "category": "masters",
+                "bio": "Shaheen has done his B.Tech in Electrical Engineering. His research interest lies in Brain Computer Interfaces. He is currently working on role of beta bursts in graded force modulation as part of his MS project. Apart from neuroscience and BCI he loves watching football. (Joint Supervision with Dr. Bhivraj Suthar)",
+                "photo": "images/Current Members/shaheen.jpg",
+                "email": "r23ab0004[at]iitj[dot]ac[dot]in",
+                "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning"],
+                "joinDate": " Jan 2024",
+                "links": {
+                    "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
+                    "github": "https://github.com/perwez009",
+                    "scholar": "https://scholar.google.com/citations?user=lVamkUAAAAAJ&hl=en&oi=ao"
+                }
+            },
+
+            {
+                "id": 2,
+                "name": "Mihir Tomar",
+                "position": "M.Tech AR/VR",
+                "period": "2024-2026",
+                "bio": "Mihir has completed his bachelors in Computer Science and Engineering. His current research focuses on integrating BCIs with Virtual Reality focusing on modulating sensorimotor dynamics using assisted action completion mechanism. He has a hobby of writing and watching stand-up poetry and also watching Anime/Movies/Sitcoms. When away from the screen, one may find him playing Badminton or Volleyball.",
+                "photo": "images/Alumni/mihir.jpeg",
+                "email": "m24air006[at]iitj[dot]ac[dot]in",
+                "interests": ["BCI-VR integration","Action Completion"],
+                "joinDate": "2024",
+                "links": {
+                    "linkedin": "https://www.linkedin.com/in/mihir-tomar/",
+                    "github": ""
+                }
+            },
+            {
+                "id": 1,
+                "name": "Vikas Kumar Sharma",
+                "position": "M.Tech AR/VR",
+                "period": "2023-2025",
+                "bio": "",
+                "photo": "images/Alumni/vikas.jpeg",
+                "email": "",
+                "interests": [],
+                "joinDate": "2024",
+                "links": {
+                    "linkedin": "",
+                    "scholar": "",
+                    "github": ""
+                }
+            }
+        ],
+        "bachelor": [
+            {
+                "id": 1,
+                "name": "Pranaya Jayprakash",
+                "position": "B.Tech Student",
+                "period": "2024-2026",
+                "bio": "Pranaya is a B.Tech student at IIT Jodhpur.",
+                "photo": "images/Alumni/pranaya.jpeg",
+                "email": "b22ee086@iitj.ac.in",
+                "interests": [
+                    "Cognitove Control",
+                    "Sensorimotor Neural Oscillations"
+                ],
+                "joinDate": "2025",
+                "links": {
+                    "linkedin": ""
+                }
+            }
+        ],
+
+        "staff": [
+            {
+                "id": 1,
+                "name": "Ashish V",
+                "position": "Junior Research Fellow (JRF)",
+                "period": "Aug 2025-Nov 2026",
+                "bio": "Ashish completed his M.Tech in Biological Engineering from IIT Gandhinagar. He is currently exploring the role of central and autonomic interaction during executive control of actions.",
+                "photo": "images/Alumni/ashish.jpg",
+                "email": "ashish[at]iitj[dot]ac[dot]in",
+                "interests": [
+                    "Cognitive Control",
+                    "Consciousness",
+                    "Motor Control"
+                ],
+                "joinDate": "2025",
+                "links": {
+                    "linkedin": "https://www.linkedin.com/in/ashish-v-56815a315/",
+                    "scholar": "",
+                    "github": ""
+                }
+            }
+        ]
+    },
     "executive_list": [
         {
             "name": "Shruti Shrikant Verma",
             "details": "Executive M. Tech AI"
         }
-        
     ],
-  "alumni_list": [
-    {
-        "name": "Manoj Tiwari",
-        "period": "Aug 2025-Apr 2026",
-        "position": "Executive M. Tech AI",
-        "current": ""
-    },
-    {
-        "name": "Rajesh Kumar Mishra",
-        "period": "Aug 2025-Apr 2026",
-        "position": "Executive M. Tech AI",
-        "current": ""
-    },
-    {
-        "name": "Sizon Nayak ",
-        "period": "Aug 2025-Apr 2026",
-        "position": "Executive M. Tech AI",
-        "current": ""
-    },
-    {
-        "name": "Sujoy Acharya",
-        "period": "Aug 2025-Apr 2026",
-        "position": "Executive M. Tech AI",
-        "current": ""
-    },
-    {
-      "name": "Gouri Patidar",
-      "period": "Aug 2024-Apr 2025",
-      "position": "Design Credit Project",
-      "current": ""
-    },
-    {
-      "name": "Sushrut Barmate",
-      "period": "Aug 2024-Apr 2025",
-      "position": "Design Credit Project",
-      "current": ""
-    },
-    {
-      "name": "Hanshika Misra",
-      "period": "Aug 2024-Apr 2025",
-      "position": "Design Credit Project",
-      "current": ""
-    },
-    {
-      "name": "Rohit Doriya",
-      "period": "2024",
-      "position": "Science of Intelligence Minor Project",
-      "current": ""
-    },
-    {
-      "name": "Srivats J.",
-      "period": "Jan-May 2024",
-      "position": "Design Credit Project",
-      "current": ""
-    },
-    {
-      "name": "Palak Singh",
-      "period": "2024",
-      "position": "B.Tech Project",
-      "current": ""
-    },
-    {
-      "name": "Palaskar Adarsh Mahesh",
-      "period": "2024",
-      "position": "B.Tech Project",
-      "current": ""
-    }
-  ]
+    "alumni_list": [
+        {
+            "name": "Manoj Tiwari",
+            "period": "Aug 2025-Apr 2026",
+            "position": "Executive M. Tech AI",
+            "current": ""
+        },
+        {
+            "name": "Rajesh Kumar Mishra",
+            "period": "Aug 2025-Apr 2026",
+            "position": "Executive M. Tech AI",
+            "current": ""
+        },
+        {
+            "name": "Sizon Nayak ",
+            "period": "Aug 2025-Apr 2026",
+            "position": "Executive M. Tech AI",
+            "current": ""
+        },
+        {
+            "name": "Sujoy Acharya",
+            "period": "Aug 2025-Apr 2026",
+            "position": "Executive M. Tech AI",
+            "current": ""
+        },
+        {
+            "name": "Gouri Patidar",
+            "period": "Aug 2024-Apr 2025",
+            "position": "Design Credit Project",
+            "current": ""
+        },
+        {
+            "name": "Sushrut Barmate",
+            "period": "Aug 2024-Apr 2025",
+            "position": "Design Credit Project",
+            "current": ""
+        },
+        {
+            "name": "Hanshika Misra",
+            "period": "Aug 2024-Apr 2025",
+            "position": "Design Credit Project",
+            "current": ""
+        },
+        {
+            "name": "Rohit Doriya",
+            "period": "2024",
+            "position": "Science of Intelligence Minor Project",
+            "current": ""
+        },
+        {
+            "name": "Srivats J.",
+            "period": "Jan-May 2024",
+            "position": "Design Credit Project",
+            "current": ""
+        },
+        {
+            "name": "Palak Singh",
+            "period": "2024",
+            "position": "B.Tech Project",
+            "current": ""
+        },
+        {
+            "name": "Palaskar Adarsh Mahesh",
+            "period": "2024",
+            "position": "B.Tech Project",
+            "current": ""
+        }
+    ]
 }

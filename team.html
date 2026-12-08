@@ -64,7 +64,22 @@
         </div>
         
         <div id="alumni-list-section" class="alumni-list-section" style="display: none;">
-            <h3>Btech Project/Design Credits/Internship Alumni</h3>
+            <!-- PhD Alumni -->
+            <h3 class="alumni-subtitle">PhD</h3>
+            <div id="alumni-phd" class="alumni-directory"></div>
+            <!-- Master Alumni -->
+            <h3 class="alumni-subtitle">Master</h3>
+            <div id="alumni-master" class="alumni-directory"></div>
+            <!-- Bachelor Alumni -->
+            <h3 class="alumni-subtitle">Bachelor</h3>
+            <div id="alumni-bachelor" class="alumni-directory"></div>
+            <!-- Research Staff Alumni -->
+            <h3 class="alumni-subtitle">Research Staff</h3>
+            <div id="alumni-staff" class="alumni-directory"></div>
+            <!-- Existing Alumni List - Keep this -->
+            <h3 class="alumni-subtitle">
+                Btech Project/Design Credits/Internship Alumni
+            </h3>
             <ul id="alumni-simple-list" class="alumni-simple-list">
             </ul>
         </div>
@@ -105,14 +120,13 @@
                 const response = await fetch('./team.json');
                 if (!response.ok) throw new Error('Failed to load team data');
                 const data = await response.json();
+                window.teamData = data.team || [];
                 
                 // 1. Display Card Profiles
                 displayTeam(data.team);
                 
-                // 2. Display Alumni List
-                if (data.alumni_list) {
-                    displayAlumniList(data.alumni_list);
-                }
+                // 2. Display Alumni Sections
+                displayAlumniList(data.alumni, data.alumni_list);
 
                 // 3. Display Executive List (NEW)
                 if (data.executive_list) {
@@ -170,18 +184,63 @@
             initReadMore();
         }
 
-        // Display Alumni List
-        function displayAlumniList(list) {
+        // Display Alumni by Degree
+
+        function displayAlumniList(alumniData, list) {
+
+            // Display cards in the specified container
+            function displayGroup(people, containerId) {
+
+                const container = document.getElementById(containerId);
+
+                container.innerHTML = people.map(person => {
+
+                    const initials = person.name
+                        .split(' ')
+                        .map(word => word[0])
+                        .slice(0, 2)
+                        .join('')
+                        .toUpperCase();
+
+                    const photo = person.photo
+                        ? `<img src="${person.photo}" alt="${person.name}"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <span class="alumni-initials" style="display:none;">${initials}</span>`
+                        : `<span class="alumni-initials">${initials}</span>`;
+
+                    return `
+                        <div class="alumni-card">
+                            <div class="alumni-photo">
+                                ${photo}
+                            </div>
+                            <h4>${person.name}</h4>
+                            <p>${person.position || ''}</p>
+                            ${person.period ? `<p class="alumni-period">${person.period}</p>` : ''}
+                        </div>
+                    `;
+
+                }).join('');
+            }
+
+            // Display each independent Alumni section
+            displayGroup(alumniData.phd || [], 'alumni-phd');
+            displayGroup(alumniData.master || [], 'alumni-master');
+            displayGroup(alumniData.bachelor || [], 'alumni-bachelor');
+            displayGroup(alumniData.staff || [], 'alumni-staff');
+
+            // Existing BTech Project/Design Credits/Internship list
             const listContainer = document.getElementById('alumni-simple-list');
-            if (!list || list.length === 0) return;
-            listContainer.innerHTML = list.map(person => `
-                <li>
-                    <strong>${person.name}</strong>
-                    <span class="alumni-details">
-                        (${person.period}, ${person.position} — Now: ${person.current})
-                    </span>
-                </li>
-            `).join('');
+
+            if (list && list.length > 0) {
+                listContainer.innerHTML = list.map(person => `
+                    <li>
+                        <strong>${person.name}</strong>
+                        <span class="alumni-details">
+                            (${person.period}, ${person.position} — Now: ${person.current})
+                        </span>
+                    </li>
+                `).join('');
+            }
         }
 
         // NEW: Display Executive List
@@ -247,7 +306,7 @@
                         alumniSection.style.display = 'block';
                         executiveSection.style.display = 'none';
                         // THIS IS THE FIX: Show cards that have category "alumni"
-                        teamMembers.forEach(m => m.style.display = (m.dataset.category === 'alumni') ? 'flex' : 'none');
+                        teamMembers.forEach(m => m.style.display = 'none');
 
                     // CASE C: Regular Categories (All, Faculty, PhD...)
                     } else {

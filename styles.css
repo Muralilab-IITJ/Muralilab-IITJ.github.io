@@ -575,3 +575,78 @@ footer { background-color: var(--color-gray-100); padding: 3rem 1.5rem; border-t
     color: #d90429; /* Highlight color */
     font-weight: 700;
 }
+
+/* ===== ALUMNI PHOTO GRID ===== */
+
+.alumni-directory {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.alumni-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.alumni-photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 12px;
+    background-color: #f0f1f2;
+    border: 1px solid #e4e6e8;
+}
+
+.alumni-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+}
+
+.alumni-initials {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.alumni-card h4 {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.alumni-card p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+    .alumni-directory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 420px) {
+    .alumni-photo {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+.alumni-period {
+    font-size: 0.8rem;
+    color: #718096;
+    font-style: italic;
+    margin-top: 4px;
+}
