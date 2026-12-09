@@ -28,7 +28,7 @@
             "photo": "images/Current Members/arpit.jpg",
             "email": "p23ai0004[at]iitj[dot]ac[dot]in",
             "interests": ["Neuroscience of Action Control","Computational Neuroscience"],
-            "joinDate": "2023",
+            "joinDate": "Jan 2024",
             "links": {
                 "linkedin": "https://www.linkedin.com/in/arpit-shrimankar-0376a4127/",
                 "scholar": "",
@@ -77,7 +77,7 @@
             "bio": "Mohammed Aflah is from Thalassery, kerala. He has completed Bsc. Psychology from University of Madras. After that, he did master's in Cognitive Sciences from CBCS Allahabad. His broad interests include memory, self-representation and vision.",
             "photo": "images/Current Members/aflah.jpeg",
             "email": "p26ai0009[at]iitj[dot]ac[dot]in",
-            "interests": [],
+            "interests": [""],
             "joinDate": "2026",
             "links": {
                 "linkedin": "https://www.linkedin.com/in/aflahjamal/",
@@ -90,14 +90,10 @@
             "name": "Prachi Sharma",
             "position": "M.Tech",
             "category": "masters",
-            "bio": "With a background in Biotechnology, Prachi is intrigued by the complexities of the human brain and its immense potential. She is currently working on brain-heart interactions and neural dynamics. She is particularly interested in the mechanisms underlying self-regulation and how understanding these processes can help individuals improve their well-being. Beyond academics, she enjoys watching documentaries exploring different cultures, traditions, and belief systems.",
+            "bio": "With a background in Biotechnology, Prachi is intrigued by the complexities of the human brain and its immense potential. She is currently working on brain-heart interactions and neural dynamics. She is particularly interested in the mechanisms underlying self-regulation and how understanding these processes can help individuals improve their well-being. Beyond academics, she enjoys watching documentaries exploring different cultures around the world.",
             "photo": "images/Current Members/prachi.jpeg",
             "email": "m26bbe006[at]iitj[dot]ac[dot]in",
-            "interests": [
-                "Brain Heart Interactions",
-                "EEG",
-                "Neural Dynamics"
-            ],
+            "interests": ["Brain Heart Interactions","EEG","Neural Dynamics"],
             "joinDate": "2026",
             "links": {
                 "linkedin": "https://www.linkedin.com/in/prachi-sharma-098531271/",
@@ -106,22 +102,53 @@
         },
         {
             "id": 7,
-            "name": "Md Shaheen Perwez",
-            "position": "Project Associate ",
-            "category": "staff",
-            "bio": "Shaheen has done his B.Tech in Electrical Engineering. His research interest lies in Brain Computer Interfaces. He has worked on the role of beta bursts in graded force modulation as part of his MS project. Apart from neuroscience and BCI he loves watching football.",
-            "photo": "images/Current Members/shaheen.jpg",
-            "email": "r23ab0004[at]iitj[dot]ac[dot]in",
-            "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning"],
-            "joinDate": " Jul 2026",
+            "name": "Harshvardhan Sachin Mundada",
+            "position": "M.Tech",
+            "category": "masters",
+            "bio": "Harshvardhan S. Mundada is working on computational modelling of ADHD using RL and statistical models to understand more about the neurodevelopmental condition. Currently persuing MTech in ARVR, did his B.Tech in CSE. He loves playing lawn tennis, and travelling. ",
+            "photo": "images/Current Members/harshvardhan_sachin_mundada.jpg",
+            "email": "m26air004[at]iitj[dot]ac[dot]in",
+            "interests": ["Computational Modelling","ADHD","Statistical Modelling"],
+            "joinDate": "2026",
             "links": {
-                "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
-                "github": "https://github.com/perwez009",
-                "scholar": "https://scholar.google.com/citations?user=lVamkUAAAAAJ&hl=en&oi=ao"
-                }
+                "linkedin": "",
+                "github": ""
+            }
         },
         {
             "id": 8,
+            "name": "Karan Wadhwani",
+            "position": "M.Tech",
+            "category": "masters",
+            "bio": "Karan Wadhwani holds a B.Tech in Computer Science and Engineering from IIIT Bhopal. His current research interests lie in gamification and its applications in ADHD, particularly in exploring game-based approaches to learning and cognition. ",
+            "photo": "images/Current Members/karan.jpeg",
+            "email": "m26air006[at]iitj[dot]ac[dot]in",
+            "interests": ["Learning and Cognition","ADHD"],
+            "joinDate": "2026",
+            "links": {
+                "linkedin": "",
+                "github": ""
+            }
+        },
+        {
+            "id": 9,
+            "name": "Vikas Chinthala",
+            "position": "B.Tech",
+            "category": "undergraduate",
+            "bio": "Vikas is currently pursuing his bachelors majoring in Chemistry with a minor in Science of Intelligence. His current research focuses on Neural Decoding of EEG data using Modern Deep learning techniques.",
+            "photo": "images/Current Members/vikas_chinthala.jpeg",
+            "email": "b23cy1004[at]iitj[dot]ac[dot]in",
+            "interests": ["Neural Decoding","Deep Learning"],
+            "joinDate": "2026",
+            "links": {
+                "linkedin": "",
+                "github": ""
+            }
+        },
+
+
+        {
+            "id": 10,
             "name": "Akshita Dabral",
             "position": "Junior Research Fellow (JRF)",
             "category": "staff",
@@ -135,6 +162,22 @@
                 "scholar": "",
                 "github": ""
             }
+        },
+        {
+            "id": 11,
+            "name": "Md Shaheen Perwez",
+            "position": "Project Associate ",
+            "category": "staff",
+            "bio": "Shaheen has done his B.Tech in Electrical Engineering. Understanding neural dynamics underlying human motor control, with particular emphasis on beta-burst dynamics and their role in graded force modulation was main focus during his MS (by Research) from IIT Jodhpur. His broader research interests include Brain–Computer Interfaces (BCIs), EEG signal processing, computational neuroscience, and machine learning applications in neuroscience. Beyond research, he is an avid football enthusiast and a passionate Liverpool FC supporter.",
+            "photo": "images/Current Members/shaheen.jpg",
+            "email": "r23ab0004[at]iitj[dot]ac[dot]in",
+            "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning","TMS-EEG"],
+            "joinDate": " Jul 2026",
+            "links": {
+                "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
+                "github": "https://github.com/perwez009",
+                "scholar": "https://scholar.google.com/citations?user=lVamkUAAAAAJ&hl=en&oi=ao"
+                }
         }        
 
         
@@ -170,7 +213,7 @@
                 "bio": "Shaheen has done his B.Tech in Electrical Engineering. His research interest lies in Brain Computer Interfaces. He is currently working on role of beta bursts in graded force modulation as part of his MS project. Apart from neuroscience and BCI he loves watching football. (Joint Supervision with Dr. Bhivraj Suthar)",
                 "photo": "images/Current Members/shaheen.jpg",
                 "email": "r23ab0004[at]iitj[dot]ac[dot]in",
-                "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning"],
+                "interests": ["Beta Bursts","Brain Computer Interface","Machine Learning","TMS-EEG"],
                 "joinDate": " Jan 2024",
                 "links": {
                     "linkedin": "http://www.linkedin.com/in/md-shaheen-perwez-088a24104",
